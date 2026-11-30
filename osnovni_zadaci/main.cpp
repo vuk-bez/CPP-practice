@@ -4,6 +4,9 @@ using namespace std;
 
 // Zadaci su iz fajla Prva grupa zadatak za vjezbu.pdf i to prva kategorija
 
+// 1. Napisati program koji učitava realan broj (temperaturu u Farenhajtima) i koji zatim
+// pretvara datu vrijednost u Celzijusovu skalu i štampa je. Formula za pretvaranje
+// Celzijusa Farenhajte je: f=9/5*c+32.
 void zad01() {
     float f;
     cin >> f;
@@ -12,6 +15,16 @@ void zad01() {
     cout << c << endl;
 }
 
+// 2. Napisati program koji omogućava korisniku da unese veličinu fajla u gigabajtima i koji
+// izračunava koliko će sekundi biti potrebno za prenos tog fajla mrežom čija je brzina
+// 100Mbit/s.
+// Napomena:
+// 1 bajt = 8 bita
+// 1 kilobajt = 1024 bajta
+// 1 megabajt = 1024 kilobajta
+// 1 gigabajt = 1024 megabajta
+// 1 kilobit = 1000 bita
+// 1 megabit = 1000 kilobita
 void zad02() {
     int velicinaFajla;
     cin >> velicinaFajla; //u gigabajtima
@@ -19,6 +32,16 @@ void zad02() {
     cout << ((float)(velicinaFajla*8)/0.1) << endl;
 }
 
+// 3. Napisati program koji štampa sljedeći oblik korišćenjem while petlje.
+// *
+// * *
+// * * *
+// * * * *
+// * * * * *
+// * * * *
+// * * *
+// * *
+// *
 void zad03() {
     int i = 1;
     while (i <= 5) {
@@ -44,6 +67,8 @@ void zad03() {
     }
 }
 
+// 4. Napisati program koji učitava prirodan broj n i štampa koliko ima različitih cifara u
+// njegovom dekadnom zapisu.
 void zad04() {
     int n;
     cin >> n;
@@ -63,6 +88,9 @@ void zad04() {
     cout << suma << endl;
 }
 
+// 5. Napisati program koji učitava prirodan broj N i štampa cifru koja se u tom broju
+// najviše puta pojavljuje. Ukoliko ima više cifara koje se pojavljuju jednak broj puta,
+// štampati bilo koju od njih.
 void zad05() {
     int n;
     cin >> n;
@@ -86,6 +114,8 @@ void zad05() {
     cout << niz[najIndex] << endl;
 }
 
+// 6. Napisati program koji učitava prirodan broj n i provjerava da li je dati broj savršen. Broj
+// je savršen ako je jednak sumi svojih djelilaca izuzev njega samog.
 void zad06() {
     int n;
     cin >> n;
@@ -121,6 +151,8 @@ bool jeDvojak(int n) {
 
     return (suma > 2 ? false : true);
 }
+// 7. Broj je dvojak ako u dekadnom zapisu ima najviše dvije različite cifre. Napisati
+// program koji za dati prirodan broj n štampa njemu najbliži dvojak broj.
 void zad07() {
     int n;
     cin >> n;
@@ -145,6 +177,8 @@ void zad07() {
     }
 }
 
+// 8. Štampa sve dvocifrene Pitagorine brojeve. Prirodan broj c je Pitagorin ukoliko postoje
+// dva broja a i b takva da je c^2 = a^2 + b^2.
 void zad08() {
     for (int c = 10; c <= 99; c++) {
         bool pitagorin = false;
@@ -177,6 +211,8 @@ bool jeArmstrongov(int n) {
     return (suma == kopija ? true : false);
 }
 
+// 9. Napisati program koji štampa sve trocifrene Armstrongove brojeve. Broj je
+// Armstrongov ukoliko je zbir kubova njegovih cifara jednak tom broju.
 void zad09() {
     for (int i = 100; i < 1000; i++) {
         if(jeArmstrongov(i)) {
@@ -199,6 +235,8 @@ bool jeProst(int n) {
     return true;
 }
 
+// 10. Napisati program koji učitava prirodan n manji od 1000 i štampa njegove proste
+// faktore. Na primjer, za broj 60 prosti faktori su 2, 3 i 5.
 void zad10() {
     int n;
     cin >> n;
@@ -217,6 +255,12 @@ void zad10() {
     cout << endl;
 }
 
+// 11. Napisati program koji učitava prirodan broj n i štampa njegovu otpornost. Otpornost
+// prirodnog broja je broj koraka potreban da se dati broj svede na jednocifren sljedećim
+// postupkom: Prvo se izračuna suma cifara tog broja. Zatim, ukoliko je ta suma
+// jednocifren broj, postupak se zaustavlja. U suprotnom se ponavlja isti postupak sa
+// dobijenom sumom. Na primjer, otpornost broja 269 je 2, jer su potrebna dva koraka
+// da se ovaj broj svede na jednocifren prethodno opisanim postupkom: 269->17->8.
 void zad11() {
     int n;
     cin >> n;
@@ -236,6 +280,8 @@ void zad11() {
     cout << otpornost << endl;
 }
 
+// 12. Napisati program kojim se određuje m i n između 1 i 100 koji zadovoljavaju uslov
+// |n^2 + m·n + m^2| = 100 i pri tome je suma n^2 + m^2 najveća.
 void zad12() {
 
     int max = 0;
@@ -255,6 +301,8 @@ void zad12() {
     cout << n << " i " << m << endl;
 }
 
+// 13. Napisati program koji učitava prirodan broj n i izračunava i štampa broj
+// s = -1 + 1/2 - 1/3 + ... + (-1)^n / n
 void zad13() {
     int n;
     cin >> n;
@@ -267,6 +315,8 @@ void zad13() {
     cout << suma << endl;
 }
 
+// 14. Napisati program koji učitava realan broj e i izračunava i štampa broj
+// s = 1 + 3/4 + 5/9 + 7/16 + 9/25 + ... sve dok sabirak ne padne ispod e.
 void zad14() {
     double e;
     cin >> e;
@@ -287,6 +337,10 @@ void zad14() {
     }
 }
 
+// 15. Napisati program koji za unijeti realan broj x i prirodan broj n izračunava i štampa
+// sljedeću sumu:
+// s = suma od i=1 do n: (-1)^(i-1) * sin^2(x-2) / i!
+// Ako je x=2 i n=54, onda je s=0.00. Ako je x=0.43 i n=1, onda je s=-1.71.
 void zad15() {
     double x;
     int n;
@@ -302,6 +356,9 @@ void zad15() {
     cout << suma << endl;
 }
 
+// 16. Napisati program koji za unijeti realan broj x i prirodan broj n izračunava i štampa
+// sljedeću sumu:
+// s = suma od i=1 do n: (-1)^i * (x+1)^(2i+1) / i!
 void zad16() {
     double x;
     int n;
@@ -317,6 +374,11 @@ void zad16() {
     cout << suma << endl;
 }
 
+// 17. Napisati program koji iscrtava pravougaonik od zvjezdica sa zadatim duzinama
+// stranica. Ako su duzine stranica 3 i 7, program treba da stampa sljedeće:
+// *******
+// *     *
+// *******
 void zad17() {
     int h, w;
     cin >> h >> w;
@@ -337,6 +399,8 @@ void zad17() {
 double rastojanje (double x1, double y1, double x2, double y2) {
     return sqrt((x2 - x1)*(x2 - x1) + (y2 - y1)*(y2 - y1));
 }
+// 18. Napisati funkciju bool trougao(float x1, float y1, float x2, float y2, float x3, float y3) koja
+// provjerava da li postoji trougao čija su tjemena (x1, y1), (x2, y2) i (x3, y3).
 void zad18() {
     double x1, x2, x3, y1, y2, y3;
     cin >> x1 >> y1 >> x2 >> y2 >> x3 >> y3;
@@ -355,6 +419,8 @@ void zad18() {
 }
 
 // ista funkcija rastojanje koristi se i za ovaj zadatak
+// 19. Napisati funkciju float povrsina(float x1, float y1, float x2, float y2, float x3, float y3)
+// koja vraća površinu trougla čija su tjemena (x1, y1), (x2, y2) i (x3, y3).
 void zad19() {
     double x1, x2, x3, y1, y2, y3;
     cin >> x1 >> y1 >> x2 >> y2 >> x3 >> y3;
@@ -370,6 +436,9 @@ void zad19() {
 }
 
 // ista funkcija rastojanje koristi se i za ovaj zadatak
+// 20. Napisati funkciju void stampaj_trougao(float x1, float y1, float x2, float y2, float x3, float
+// y3) koja štampa tjemena trougla (x1, y1), (x2, y2) i (x3, y3) u smjeru kazaljke na satu
+// počevši od tjemena najbližeg koordinatnom početku.
 void zad20() {
     double x1, x2, x3, y1, y2, y3;
     cin >> x1 >> y1 >> x2 >> y2 >> x3 >> y3;
@@ -431,6 +500,8 @@ void zad20() {
 }
 
 // u nastavku su iterativne verzije zadataka oznacene sa I, a rekurzivne sa R
+// 21. Napisati iterativnu i rekurzivnu funkciju int okreni(int n) koja vraća prirodan broj n
+// napisan zdesna u lijevo. Na primjer, ako je n=269 funkcija treba da vrati broj 962.
 void zad21I() {
     int n;
     cin >> n;
@@ -457,6 +528,8 @@ int zad21R(int n, int i) {
     return cifra*pow(10, i-1) + zad21R(n/10, i-1);
 }
 
+// 22. Napisati iterativnu i rekurzivnu funkciju int parne_cifre(int n) koja izbacuje sve parne
+// cifre iz cijelog broja n.
 void zad22I(){
     int n;
     cin >> n;
@@ -497,6 +570,9 @@ int zad22R(int n) {
     }
 }
 
+// 23. Napisati rekurzivnu i iterativnu funkciju float broj_riba(int x, int p, int s) koja računa
+// nakon koliko godina će broj riba u jezeru pasti ispod kritične vrijednosti x, ako je
+// trenutni broj riba s, a broj riba se smanjuje za p procenata godišnje.
 void zad23I() {
     double x, s, p;
     cin >> x >> s >> p;
@@ -518,6 +594,9 @@ double zad23R(double x, double s, double p) {
     return zad23R(x, s - s*p/100, p) + 1;
 }
 
+// 24. Napisati program koji sa standardnog ulaza učitava prirodan broj i provjerava da li je
+// taj broj djeljiv svakom svojom cifrom. Na primjer, brojevi 48 i 128 su djeljivi svakom
+// svojom cifrom.
 void zad24() {
     int n;
     cin >> n;
@@ -536,6 +615,9 @@ void zad24() {
     cout << "Vazi" << endl;
 }
 
+// 25. Napisati program koji sa standardnog ulaza učitava prirodan broj i provjerava da li je
+// skup prostih faktora toga broja ograničen na brojeve 2, 3 i 5. Na primjer, broj 6 jeste
+// takav broj, dok broj 14 nije.
 void zad25() {
     int n;
     cin >> n;

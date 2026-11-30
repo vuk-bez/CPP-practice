@@ -17,6 +17,8 @@ void ispisNiza(int* niz, int n) {
     }
 }
 
+// 26. Napisati program koji izračunava koliko ima parnih brojeva većih od unesenog broja
+// k u nizu od n cijelih brojeva.
 void zad26() {
     int n, k;
     cin >> n >> k;
@@ -35,6 +37,8 @@ void zad26() {
     cout << suma << endl;
 }
 
+// 27. Napisati program koji od niza cijelih brojeva a formira nizove b i c, tako da su elementi
+// niza b parni elementi niza a, a elementi niza c neparni elementi.
 void zad27() {
     int n;
     cin >> n;
@@ -66,6 +70,9 @@ void zad27() {
     delete[] parniNiz;
 }
 
+// 28. Napisati program u kojem se učitava broj n i niz cijelih brojeva a dužine n. Zatim se
+// na osnovu ovog niza formira i ispisuje niz b u kojem se svaki element duplira. Na
+// primjer, za niz a: [1, 2, 3], niz b je: [1, 1, 2, 2, 3, 3].
 void zad28() {
     int n;
     cin >> n;
@@ -85,6 +92,9 @@ void zad28() {
     delete[] niz;
 }
 
+// 29. Napisati funkciju koja parne elemente niza cijelih brojeva a premješta na početak, a
+// neparne na kraj. Na primjer niz a: [2, 14, 25, 31, 26, 29, 47, 35] treba transformisati u
+// niz [2, 14, 26, 25, 29, 31, 47, 35].
 void zad29() {
     int n;
     cin >> n;
@@ -107,6 +117,8 @@ void zad29() {
     delete[] niz;
 }
 
+// 30. Napisati program koji za date nizove ects kredita za predmete i niz ocjena studenta
+// na tim predmetima računa i štampa prosjek studenta.
 void zad30() {
     int n;
     cin >> n;
@@ -128,6 +140,8 @@ void zad30() {
     delete[] ocjene;
 }
 
+// 31. Napisati program koji učitava niz cijelih brojeva i provjerava da li u tom nizu ima
+// duplikata (elemenata koji se javljaju više od jednog puta).
 void zad31() {
     int n;
     cin >> n;
@@ -149,6 +163,9 @@ void zad31() {
     delete[] niz;
 }
 
+// 32. Napisati program koji učitava niz od N prirodnih brojeva. Svaki element niza je broj
+// manji ili jednak N. Program treba da odštampa sve prirodne brojeve manje ili
+// jednake N koji se ne pojavljuju u unesenom nizu.
 void zad32() {
     int n;
     cin >> n;
@@ -176,6 +193,9 @@ void zad32() {
     delete[] niz;
 }
 
+// 33. Napisati program koji učitava niz od N prirodnih brojeva. Svaki element niza je broj iz
+// opsega od 1 do N. Program treba da odštampa broj koji se najviše puta pojavljuje u
+// unesenom nizu. Možete smatrati da će postojati tačno jedan takav broj.
 void zad33() {
     int n;
     cin >> n;
@@ -205,6 +225,9 @@ void zad33() {
     delete[] mapa;
     delete[] niz;
 }
+
+// 34. Ako su dva polinoma dati nizom svojih koeficijenata, napisati program koji računa
+// njihov zbir i proizvod pomoću odgovarajućih funkcija.
 
 void zad34() {
     int n, m;
@@ -254,6 +277,12 @@ void zad34() {
 
 }
 
+// 35. Napisati program koji u datom nizu cijelih brojeva a pronalazi sve indekse i takve da
+// važi da je suma elemenata niza prije elementa a[i] jednaka sumi elemenata nakon tog
+// elementa. Ukoliko takav indeks ne postoji, štampati -1.
+// Na primjer, ako je dat niz a=[ 0, -3, 5, -4, -2, 3, 1, 0] indeksi koji ispunjavaju ovaj uslov
+// su 0,3 i 7.
+
 void zad35() {
     int n;
     cin >> n;
@@ -281,6 +310,12 @@ void zad35() {
     if (indicator == 0) cout << "-1" << endl;
     delete[] niz;
 }
+
+// 36. Data su dva velika prirodna broja predstavljena pomoću nizova. Svaka cifra broja je
+// zaseban element u nizu. Napisati funkcije za sabiranje i oduzimanje tih brojeva. Na
+// primjer, ako su dati nizovi [6, 3, 4, 9, 2, 8, 7, 4] i [2, 5, 8, 7, 3, 4, 6], zbir je [6, 6, 0, 8,
+// 0, 2, 2, 0], a razlika [6, 0, 9, 0, 5, 5, 2, 8]. Možete pretpostaviti da je prvi broj uvijek
+// veći ili jednak drugom.
 
 void zad36() {
     int n, m;
@@ -343,6 +378,23 @@ void zad36() {
 
 }
 
+// 37. Napisati program koji učitava dva niza od po N realnih brojeva koji zajedno čine N
+// kompleksnih brojeva. Prvi niz sadrži realne djelove, a drugi niz sadrži imaginarne
+// djelove tih kompleksnih brojeva. Program treba da izračuna i odštampa proizvod
+// unesenih kompleksnih brojeva.
+// Ulaz: U prvom redu ulaza dat je prirodan broj N – broj kompleksnih brojeva. U drugom
+// redu ulaza dato je N realnih brojeva koji predstavljaju realne djelove kompleksnih
+// brojeva, a u trećem redu ulaza dato je N realnih brojeva koji predstavljaju imaginarne
+// djelove kompleksnih brojeva.
+// Izlaz: U jedinom redu izlaza odštampati dva realna broja koji predstavljaju realni i
+// imaginarni dio proizvoda N kompleksnih brojeva iz ulaza:
+//   Ulaz:          Ulaz:
+//   3              4
+//   1 2 3          1.2 2.4 -3.6 -4.8
+//   3 2 1          -5.5 -3.3 1.1 3.3
+//   Izlaz:         Izlaz:
+//   -20.0 20.0     -502.90106 27.79918
+
 void zad37() {
     int n;
     cin >> n ;
@@ -371,6 +423,22 @@ void zad37() {
 int rastojanje (int x1, int y1, int x2, int y2) {
     return sqrt((x2 - x1)*(x2 - x1) + (y2 - y1)*(y2 - y1));
 }
+
+// 38. Napisati program koji učitava niz od N tačaka u ravni (N>2) i pronalazi i štampa
+// površinu najvećeg trougla koji se može formirati sa tri tačke iz tog niza.
+// Ulaz: U prvom redu ulaza dat je prirodan broj N – broj tačaka. U narednih N redova
+// data su po dva realna broja koji predstavljaju koordinate tačaka.
+// Izlaz: U jedinom redu izlaza odštampati realan broj koji predstavlja površinu najvećeg
+// trougla koji se može formirati od tačaka iz datog niza.
+//   Ulaz:      Ulaz:      Ulaz:      Ulaz:
+//   3          4          5          4
+//   0 0        1 1        2 3        1.2 2.5
+//   1 0        2 2        5 1        3.1 4.7
+//   0 1        3 1        1 1        5.0 1.5
+//   4 4        6 4        6.3 7.1
+//   3 7
+//   Izlaz:     Izlaz:     Izlaz:     Izlaz:
+//   0.5        1.5        15.0       10.3375
 
 void zad38() {
     int n;
@@ -405,6 +473,24 @@ void zad38() {
 
 }
 
+// 39. Neka je dat niz od N tačaka u ravni (N>1). Napisati program koji provjerava da li sve
+// tačke pripadaju istoj pravoj. Ukoliko su sve tačke kolinearne, program treba da
+// odštampa “DA”, a “NE” u suprotnom.
+// Napomena: Za poređenje jednakosti dva realna broja A i B koristiti sljedeći izraz |A-
+// B|<ε, gdje je ε proizvoljno uzeti mali realan broj (npr. 0.001).
+// Ulaz: U prvom redu ulaza dat je prirodan broj N. U narednih N redova data su po dva
+// realna broja X i Y, koji predstavljaju koordinate tačke u ravni.
+// Izlaz: U jedinom redu izlaza odštampati riječ “DA” ako sve tačke pripadaju istoj pravoj,
+// a “NE” u suprotnom.
+//   Ulaz:      Ulaz:
+//   5          4
+//   2 3        2.2 3.1
+//   5 6        5.4 6.7
+//   4 5        1.5 3.4
+//   3 4        7.8 5.5
+//   1 2
+//   Izlaz:     Izlaz:
+//   DA         NE
 void zad39() {
     int n;
     cin >> n;

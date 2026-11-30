@@ -3,8 +3,8 @@
 #include <cmath>
 using namespace std;
 
-// zad 1. --- Napisati program koji učitava riječ i ispisuje prvo samoglasnike, a zatim suglasnike u 
-//            datoj riječi.
+// 1. Napisati program koji učitava riječ i ispisuje prvo samoglasnike, a zatim suglasnike u
+// datoj riječi.
 
 bool jeSamoglasnik(char a) {
     a = tolower(a);
@@ -26,8 +26,8 @@ void zad1() {
 
 }
 
-// zad 2. --- Napisati program koji učitava riječ i u njoj sva velika slova pretvara u mala i štampa 
-//            dobijeni string.
+// 2. Napisati program koji učitava riječ i u njoj sva velika slova pretvara u mala i štampa
+// dobijeni string.
 
 void zad2() {
 
@@ -42,9 +42,9 @@ void zad2() {
     cout << rijec << endl;
 }
 
-// zad 3. --- Napisati funkciju void velikaSlova(string& s) koja transformiše string s tako što između 
-//            svaka dva uzastopna velika slova umetne karakter ‘_’. Na primjer, unijeti string s = 
-//            "aBCDeF3GH", funkcija treba da transformiše u "aB_C_DeF3G_H".
+// 3. Napisati funkciju void velikaSlova(string& s) koja transformiše string s tako što između
+// svaka dva uzastopna velika slova umetne karakter ‘_’. Na primjer, unijeti string s =
+// "aBCDeF3GH", funkcija treba da transformiše u "aB_C_DeF3G_H".
 
 void zad3() {
 
@@ -61,10 +61,10 @@ void zad3() {
 
 }
 
-// zad 4. --- Napisati funkciju void umetniSlovo(string& s) koja transformiše string s tako što nakon 
-//            svakog velikog slova u stringu umetne njemu odgovarajuće malo slovo. Na primjer, 
-//            unijeti  string  S="ProGraMiraNje",  funkcija  treba  da  transformiše  u 
-//            "PproGgraMmiraNnje".
+// 4. Napisati funkciju void umetniSlovo(string& s) koja transformiše string s tako što nakon
+// svakog velikog slova u stringu umetne njemu odgovarajuće malo slovo. Na primjer,
+// unijeti string S="ProGraMiraNje", funkcija treba da transformiše u
+// "PproGgraMmiraNnje".
 
 void zad4() {
 
@@ -81,9 +81,9 @@ void zad4() {
     cout << rijec << endl;
 }
 
-// zad 5. --- Napisati  funkciju  void  samoglasnici(string&  s)  koja  transformiše  string  s  tako  što 
-//            između svaka dva uzastopna samoglasnika umetne karakter ‘-’. Na primjer, unijeti 
-//            string s = "AbcEaoU7", funkcija treba da transformiše u "AbcE-a-o-U7".
+// 5. Napisati funkciju void samoglasnici(string& s) koja transformiše string s tako što
+// između svaka dva uzastopna samoglasnika umetne karakter ‘-’. Na primjer, unijeti
+// string s = "AbcEaoU7", funkcija treba da transformiše u "AbcE-a-o-U7".
 
 void zad5() {
 
@@ -99,10 +99,10 @@ void zad5() {
     cout << rijec << endl;
 }
 
-// zad 6. --- Napisati funkciju void cifre(string& s) koja transformiše string s tako što nakon svake 
-//            parne cifre u stringu umetne slovo ‘P’, a nakon svake neparne cifre slovo ‘N’. Na 
-//            primjer, unijeti string S="ab2cg3#1",  funkcija treba da transformiše u 
-//            "ab2Pcg3N#1N"
+// 6. Napisati funkciju void cifre(string& s) koja transformiše string s tako što nakon svake
+// parne cifre u stringu umetne slovo ‘P’, a nakon svake neparne cifre slovo ‘N’. Na
+// primjer, unijeti string S="ab2cg3#1", funkcija treba da transformiše u
+// "ab2Pcg3N#1N".
 
 void zad6() {
     int parne[] = {0,2,4,6,8};
@@ -127,10 +127,10 @@ void zad6() {
     cout << rijec << endl;
 }
 
-// zad 7. --- Napisati funkciju void umetniCifru(string& s) koja transformiše taj string s tako što 
-//            nakon svake cifre veće od 0 u stringu umetne cifru za jedan manju, a nakon cifre 0 
-//            umetne cifru 9. Na primjer, unijeti string s = "ab2c9#03", funkcija treba da transformiše 
-//            u "ab21c98#0932".
+// 7. Napisati funkciju void umetniCifru(string& s) koja transformiše taj string s tako što
+// nakon svake cifre veće od 0 u stringu umetne cifru za jedan manju, a nakon cifre 0
+// umetne cifru 9. Na primjer, unijeti string s = "ab2c9#03", funkcija treba da transformiše
+// u "ab21c98#0932".
 
 void zad7() {
 
@@ -157,13 +157,13 @@ void zad7() {
     cout << rijec << endl;
 }
 
-// zad 8. --- Napisati funkciju bool ciklicno(string s, string t, int k) koja provjerava da li se string t 
-//            moze dobiti cikličnim pomjeranjem stringa s za k mjesta ulijevo ili udesno. 
+// 8. Napisati funkciju bool ciklicno(string s, string t, int k) koja provjerava da li se string t
+// moze dobiti cikličnim pomjeranjem stringa s za k mjesta ulijevo ili udesno.
 
 
-// zad 9. --- Napisati funkciju string premjesti(string s) koja od stringa s pravi string u kojem su 
-//            samoglasnici ispred suglasnika. Možete pretpostaviti da će se s sastojati samo od 
-//            malih slova. 
+// 9. Napisati funkciju string premjesti(string s) koja od stringa s pravi string u kojem su
+// samoglasnici ispred suglasnika. Možete pretpostaviti da će se s sastojati samo od
+// malih slova.
 
 void zad9() {
 
@@ -186,8 +186,8 @@ void zad9() {
     cout << rijec << endl;
 }
 
-// zad 10. --- Napisati funkciju string saberi(string a, string b) koja sabira binarne brojeve a i b koji 
-//             su zadati kao stringovi. Na primjer, ako je a=“111“ i b = “11”, rješenje je “1000”
+// 10. Napisati funkciju string saberi(string a, string b) koja sabira binarne brojeve a i b koji
+// su zadati kao stringovi. Na primjer, ako je a=“111“ i b = “11”, rješenje je “1000”
 
 void zad10() {
     string s1;
@@ -253,9 +253,9 @@ void zad10() {
    
 }
 
-// zad 11. --- Napisati program koji nalazi i štampa najduži zaajednički prefiks za dva stringa. Na 
-//             primjer,  ukoliko  su  dati  stringovi  A=”programiranje  1”  i  B=”programski  jezik  C++”, 
-//             najduži zajednički prefiks je “program”.
+// 11. Napisati program koji nalazi i štampa najduži zaajednički prefiks za dva stringa. Na
+// primjer, ukoliko su dati stringovi A=”programiranje 1” i B=”programski jezik C++”,
+// najduži zajednički prefiks je “program”.
 
 void zad11() {
     string s1;
@@ -272,9 +272,9 @@ void zad11() {
     cout << rez << endl;
 }
 
-// zad 12. --- Napisati program koji učitava dva stringa jednake dužine i od njih pravi treći string tako 
-//             što u njemu naizmjenično postavlja slova iz jednog, pa drugog stringa. Na primjer, za 
-//             stringove “pmf“ i “abc“ rezultat treba da bude “pambfc“. 
+// 12. Napisati program koji učitava dva stringa jednake dužine i od njih pravi treći string tako
+// što u njemu naizmjenično postavlja slova iz jednog, pa drugog stringa. Na primjer, za
+// stringove “pmf“ i “abc“ rezultat treba da bude “pambfc“.
 
 void zad12() {
    string s1;
@@ -290,11 +290,11 @@ void zad12() {
    cout << s3 << endl;
 }
 
-// zad 13. --- Napisati  program  koji  provjerava  validnost  unijete  šifre.  Šifra  se  smatra  validnom 
-//            ukoliko ima barem 8 karaktera i dodatno ispunjava sljedeće kriterijume 
-//              Sadrži barem jedno veliko i barem jedno malo slovo abecede, 
-//              Sadrži barem jednu cifru, 
-//              Sadrži barem jedan od specijalnih karaktera iz skupa {$,#,@}.
+// 13. Napisati program koji provjerava validnost unijete šifre. Šifra se smatra validnom
+// ukoliko ima barem 8 karaktera i dodatno ispunjava sljedeće kriterijume
+//   - Sadrži barem jedno veliko i barem jedno malo slovo abecede,
+//   - Sadrži barem jednu cifru,
+//   - Sadrži barem jedan od specijalnih karaktera iz skupa {$,#,@}.
 
 void zad13() {
     string sifra;
@@ -325,15 +325,15 @@ void zad13() {
 
 }
 
-// zad 14. --- Rimske  cifre  predstavljene  su  simbolima  I=1,  V=5,  X=10,  L=50,  C=100,  D=500, 
-//             M=1000. Na primjer, broj 7 se rimskim ciframa piše kao “VII” (5+1+1), 63 kao “LXIII” 
-//             (50+10+1+1+1), 2021 kao “MMXXI” (1000+1000+10+10+1) itd. Rimski brojevi pišu se 
-//             od većih cifara ka manjim, osim u nekoliko posebnih slučajeva: 
-//               I se može naći ispred V i X kako bi se dobili brojevi 4 i 9. 
-//               X se može naći ispred L i C kako bi se dobili brojevi 40 i 90. 
-//               C se može naći ispred D i M kako bi se dobili brojevi 400 i 900. 
-//             Napisati program koji sa standardnog ulaza učitava string koji predstavlja rimski broj i 
-//             izračunava i štampa njegovu vrijednost u dekadnom brojnom sistemu.
+// 14. Rimske cifre predstavljene su simbolima I=1, V=5, X=10, L=50, C=100, D=500,
+// M=1000. Na primjer, broj 7 se rimskim ciframa piše kao “VII” (5+1+1), 63 kao “LXIII”
+// (50+10+1+1+1), 2021 kao “MMXXI” (1000+1000+10+10+1) itd. Rimski brojevi pišu se
+// od većih cifara ka manjim, osim u nekoliko posebnih slučajeva:
+//   - I se može naći ispred V i X kako bi se dobili brojevi 4 i 9.
+//   - X se može naći ispred L i C kako bi se dobili brojevi 40 i 90.
+//   - C se može naći ispred D i M kako bi se dobili brojevi 400 i 900.
+// Napisati program koji sa standardnog ulaza učitava string koji predstavlja rimski broj i
+// izračunava i štampa njegovu vrijednost u dekadnom brojnom sistemu.
 
 void zad14() {
     string s1;
@@ -379,16 +379,25 @@ void zad14() {
     cout << vrijednost << endl;
 }
 
-// zad 15. --- isti kao zadatak 14.
-// zad 16. --- Napisati program koji sa standardnog ulaza učitava string koji predstavlja evidenciju 
-//             o prisustvovanju studenta predavanjima. Ovaj string sastoji se iz karaktera P, O, L. 
-//             Karakter P označava da je student prisustvovao času, karakter O da je student 
-//             odsustvovao sa časa, a karakter L da je student zakasnio na čas. Program treba da 
-//             provjeri da li će student dobiti poene za prisustvo i odštampa odgovarajuću poruku. 
-//             Student će dobiti poene za prisustvo ukoliko nije odsustvovao sa više od dva časa 
-//             uzastopno i ako nije zakasnio na više od tri uzastopna časa. Na primjer, ako je zapis 
-//             prisustva “PPOOLLLOP”, student će dobiti poene za prisustvo, dok student sa 
-//             sljedećim zapisom “PPOOLOOOP” neće dobiti poene za prisustvo.
+// 15. Rimske cifre predstavljene su simbolima I=1, V=5, X=10, L=50, C=100, D=500,
+// M=1000. Na primjer, broj 7 se rimskim ciframa piše kao “VII” (5+1+1), 63 kao “LXIII”
+// (50+10+1+1+1), 2021 kao “MMXXI” (1000+1000+10+10+1) itd. Rimski brojevi pišu se
+// od većih cifara ka manjim, osim u nekoliko posebnih slučajeva:
+//   - I se može naći ispred V i X kako bi se dobili brojevi 4 i 9.
+//   - X se može naći ispred L i C kako bi se dobili brojevi 40 i 90.
+//   - C se može naći ispred D i M kako bi se dobili brojevi 400 i 900.
+// Napisati program koji sa standardnog ulaza prirodan broj N < 4000 i koji štampa
+// odgovarajući broj zapisan rimskim ciframa.
+
+// 16. Napisati program koji sa standardnog ulaza učitava string koji predstavlja evidenciju
+// o prisustvovanju studenta predavanjima. Ovaj string sastoji se iz karaktera P, O, Z.
+// Karakter P označava da je student prisustvovao času, karakter O da je student
+// odsustvovao sa časa, a karakter Z da je student zakasnio na čas. Program treba da
+// provjeri da li će student dobiti poene za prisustvo i odštampa odgovarajuću poruku.
+// Student će dobiti poene za prisustvo ukoliko nije odsustvovao sa više od dva časa
+// uzastopno i ako nije zakasnio na više od tri uzastopna časa. Na primjer, ako je zapis
+// prisustva “PPOOLLLOP”, student će dobiti poene za prisustvo, dok student sa
+// sljedećim zapisom “PPOOLOOOP” neće dobiti poene za prisustvo.
 
 void zad16() {
     string s1;
@@ -428,13 +437,21 @@ void zad16() {
     cout << "Dobija bodove" << endl;
 }
 
-// zad 17. ---  Lower camel case i snake case su konvencije za imenovanje funkcija i promjenljivih 
-//              koje se koriste u programiranju. U lower camel case notaciji prvo slovo identifikatora 
-//              je malo, a prvo slovo svake naredne riječi je veliko (npr. brojMobilnogTelefona, 
-//              izracunajUkupnuSumu). U snake case notaciji su sva slova identifikatora mala, a 
-//              riječi su razdvojene donjim crtama (npr. broj_mobilnog_telefona, 
-//              izracunaj_ukupnu_sumu). Napisati program koji identifikator napisan u Lower camel 
-//              case-u pretvara u identifikator u snake case-u.
+// 17. Lower camel case i snake case su konvencije za imenovanje funkcija i promjenljivih
+// koje se koriste u programiranju. U lower camel case notaciji prvo slovo identifikatora
+// je malo, a prvo slovo svake naredne riječi je veliko (npr. brojMobilnogTelefona,
+// izracunajUkupnuSumu). U snake case notaciji su sva slova identifikatora mala, a
+// riječi su razdvojene donjim crtama (npr. broj_mobilnog_telefona,
+// izracunaj_ukupnu_sumu). Napisati program koji identifikator napisan u Lower camel
+// case-u pretvara u identifikator u snake case-u.
+// Ulaz: U jedinom redu ulaza dat je string koji predstavlja indetifikator u lower camel
+// case-u.
+// Izlaz: U jedinom redu izlaza odštampati odgovarajući identifikator u snake case-u.
+// Primjeri:
+// Ulaz:                            Ulaz:                            Ulaz:
+// brojMobilnogTelefona             izracunajUkupnuSumu              funkcija1
+// Izlaz:                           Izlaz:                           Izlaz:
+// broj_mobilnog_telefona           izracunaj_ukupnu_sumu            funkcija1
 
 void zad17() {
     string s1;
@@ -453,9 +470,9 @@ void zad17() {
     cout << s2 << endl;
 }
 
-// zad 18. --- Napisati program koji učitava string koji predstavlja naziv Excel kolone. Program 
-//             treba da odštampa redni broj unsene kolone. Na primjer: “A” → 1, “B” → 2, “C” → 
-//             2,..., “Z” → 26, “AA” → 27, “AB” → 28, itd. 
+// 18. Napisati program koji učitava string koji predstavlja naziv Excel kolone. Program
+// treba da odštampa redni broj unsene kolone. Na primjer: “A” → 1, “B” → 2, “C” →
+// 2,…, “Z” → 26, “AA” → 27, “AB” → 28, itd.
 
 void zad18() {
     string s1;
@@ -469,9 +486,9 @@ void zad18() {
     cout << broj << endl;
 }
 
-// zad 19. --- Napisati program koji učitava prirodan broj koji predstavlja redni broj Excel kolone. 
-//             Program treba da odštampa naziv unsene kolone. Na primjer: 1 → “A”, 2 → “B”, 2 → 
-//             “C”,..., 26 → “Z”, 27 → “AA”, 28 → “AB”, itd. 
+// 19. Napisati program koji učitava prirodan broj koji predstavlja redni broj Excel kolone.
+// Program treba da odštampa naziv unsene kolone. Na primjer: 1 → “A”, 2 → “B”, 2 →
+// “C”,…, 26 → “Z”, 27 → “AA”, 28 → “AB”, itd.
 
 void zad19() {
     int broj;
@@ -495,12 +512,17 @@ void zad19() {
 
 }
 
-// zad 20. --- Napisati program koji učitava string oblika “<naziv1><broj1>:<naziv2><broj2>” koji 
-//             predstavlja  opseg  Excel  ćelija.  Djelovi  stringa  <naziv1>  i  <broj1>  određuju  naziv 
-//             kolone i broj reda gornje lijeve ćelije iz opsega, a djelovi <naziv2> i <broj2> određuju 
-//             naziv kolone i broj reda donje desne ćelije iz opsega. Program treba da odštampa 
-//             koliko ukupno ćelija sadrži dati opseg. Nazivi Excel kolona se zadaju u sljedećem 
-//             redosljedu “A”, “B”, “C”, ..., “Z”, “AA”, “AB”, “AC”, ..., “AZ”, “BA”, “BB”, itd. 
+// 20. Napisati program koji učitava string oblika “<naziv1><broj1>:<naziv2><broj2>” koji
+// predstavlja opseg Excel ćelija. Djelovi stringa <naziv1> i <broj1> određuju naziv
+// kolone i broj reda gornje lijeve ćelije iz opsega, a djelovi <naziv2> i <broj2> određuju
+// naziv kolone i broj reda donje desne ćelije iz opsega. Program treba da odštampa
+// koliko ukupno ćelija sadrži dati opseg. Nazivi Excel kolona se zadaju u sljedećem
+// redosljedu “A”, “B”, “C”, …, “Z”, “AA”, “AB”, “AC”, …, “AZ”, “BA”, “BB”, itd.
+// Primjeri:
+//   Ulaz:                        Ulaz:                          Ulaz:
+//   A1:B2                        A3:L3                          A1:AA3
+//   Izlaz:                       Izlaz:                         Izlaz:
+//   4                            12                             81
 int konverzija(string &s1) {
 
     int broj = 0;
@@ -550,10 +572,10 @@ void zad20() {
 
 }
 
-// zad 21. --- Napisati program koji učitava dvije niske karaktera koje predstavljaju elemente dva 
-//             skupa. Skupovi nemaju više od 26 elemenata. Program treba da odredi i odštampa 
-//             niske koje predstavljaju uniju, presjek i simetričnu razliku dva skupa. Elementi niski su 
-//             mala slova engleske abecede.
+// 21. Napisati program koji učitava dvije niske karaktera koje predstavljaju elemente dva
+// skupa. Skupovi nemaju više od 26 elemenata. Program treba da odredi i odštampa
+// niske koje predstavljaju uniju, presjek i simetričnu razliku dva skupa. Elementi niski su
+// mala slova engleske abecede.
 void unija(string &s1, string &s2) {
     int niz[26] = {0};
     for(int i = 0; i < s1.size(); i++) {
@@ -634,8 +656,8 @@ void zad21() {
 
 }
 
-// zad 22. --- Napisati program koji provjerava da li je unijeti string oblika 𝑎2n𝑏m𝑐2n za proizvoljne 
-// prirodne brojeve m i n. Na primjer, aabcc i aaaabbcccc jesu riječi ovog oblika, dok 
+// 22. Napisati program koji provjerava da li je unijeti string oblika a^(2n) b^m c^(2n) za proizvoljne
+// prirodne brojeve m i n. Na primjer, aabcc i aaaabbcccc jesu riječi ovog oblika, dok
 // aaabccc nije.
 
 void zad22() {
@@ -689,9 +711,15 @@ void zad22() {
 
 }
 
-// zad 23. --- Napisati program koji sa standardnog ulaza učitava string S i transformiše dati string 
-//             tako  što  okrene  redosljed  svih  slova,  a  ostale  karaktere  zadrži  na  postojećim 
-//             pozicijama.
+// 23. Napisati program koji sa standardnog ulaza učitava string S i transformiše dati string
+// tako što okrene redosljed svih slova, a ostale karaktere zadrži na postojećim
+// pozicijama.
+// Napomena: Za maksimalan broj poena nije dozvoljeno koristiti pomoćni string.
+// Primjeri:
+//   Ulaz:                                        Ulaz:
+//   ab-cd                                        a#bC?dEf-ghIj
+//   Izlaz:                                       Izlaz:
+//   dc-ba                                        j#Ih?gfE-dCba
 
 void zad23() {
     string s1;
@@ -712,9 +740,15 @@ void zad23() {
     cout << s1 << endl;
 }
 
-// zad 24. ---  Napisati program koji sa standardnog ulaza učitava string S i transformiše dati string 
-//              tako što okrene redosljed svih samoglasnika, a ostale karaktere zadrži na postojećim 
-//              pozicijama.
+// 24. Napisati program koji sa standardnog ulaza učitava string S i transformiše dati string
+// tako što okrene redosljed svih samoglasnika, a ostale karaktere zadrži na postojećim
+// pozicijama.
+// Napomena: Za maksimalan broj poena nije dozvoljeno koristiti pomoćni string.
+// Primjeri:
+//   Ulaz:                                        Ulaz:
+//   Podgorica                                    Kolokvijum
+//   Izlaz:                                       Izlaz:
+//   Padgiroco                                    Kulikvojom
 
 void zad24() {
     string s1;
@@ -735,9 +769,17 @@ void zad24() {
     cout << s1 << endl;
 }
 
-// zad 25. --- Napisati program koji za data dva stringa S i T provjerava da li su jednaki kada se 
-//             otkucaju  na  tastaturi.  Karakter  ‘#’  ima  specijalno  značenje  i  predstavlja  pritisak 
-//             backspace dugmeta na tastaturi (brisanje karaktera ispred kursora). 
+// 25. Napisati program koji za data dva stringa S i T provjerava da li su jednaki kada se
+// otkucaju na tastaturi. Karakter ‘#’ ima specijalno značenje i predstavlja pritisak
+// backspace dugmeta na tastaturi (brisanje karaktera ispred kursora).
+// Ulaz: U prvom redu ulaza dat je string S. U drugom redu ulaza dat je string T.
+// Izlaz: U jedinom redu izlaza odštampati “DA” ukoliko su dva stringa jednaki, a “NE” u
+// suprotnom. Primjeri:
+//   Ulaz:                            Ulaz:                        Ulaz:
+//   ab#c                             ##ab#                        b#c
+//   ad#c                             c#d#a                        #bc
+//   Izlaz:                           Izlaz:                       Izlaz:
+//   DA                               DA                           NE
 
 void zad25() {
     string s1;
@@ -773,9 +815,10 @@ void zad25() {
     }
 }
 
-// zad 26. --- Napisati funkciju string cezar(string s, int k) koja šifrira Cezarovom šifrom string s koji 
-//             sadrži isključivo mala slova engleske abecede. Cezarovo šifriranje se vrši tako što se 
-//             svako slovo ciklično pomjeri za k mjesta udesno po abecedi. 
+// 26. Napisati funkciju string cezar(string s, int k) koja šifrira Cezarovom šifrom string s koji
+// sadrži isključivo mala slova engleske abecede. Cezarovo šifriranje se vrši tako što se
+// svako slovo ciklično pomjeri za k mjesta udesno po abecedi. Na primjer za k=2 ’a’ se
+// šifrira kao ’c’, ’b’ kao ’d’ itd.
 
 void zad26() {
     string s;
@@ -789,10 +832,17 @@ void zad26() {
     cout << s << endl;
 }
 
-// zad 28. ---  Napisati program koji sa standardnog ulaza učitava string genom koji se sastoji od 
-//              velikih slova ’A’, ’C’, ’G’, ’T’ (skraćenice za 4 nukleotidne baze adenin, citozin, guanin 
-//              i timin) i broj k. Vaš program treba da pronađe i odštampa sve podstringove stringa 
-//              genom dužine k koji sadrže sva četiri slova. Ne štampati duplikate. 
+// 28. Napisati program koji sa standardnog ulaza učitava string genom koji se sastoji od
+// velikih slova ’A’, ’C’, ’G’, ’T’ (skraćenice za 4 nukleotidne baze adenin, citozin, guanin
+// i timin) i broj k. Vaš program treba da pronađe i odštampa sve podstringove stringa
+// genom dužine k koji sadrže sva četiri slova. Ne štampati duplikate.
+// Ulaz:                          Ulaz:
+// AAAACTGA                       AAAAACCCCCAAAAAGGGTTTCCCAAAAAGGGTTT
+// 4                              10
+// Izlaz:                         Izlaz:
+// ACTG                           CAAAAAGGGT
+// CTGA                           GTTTCCCAAA
+//                                TCCCAAAAAG
 
 bool validan(string &s) {
     int niz[4] = {0};
@@ -826,10 +876,20 @@ void zad28() {
     }
 
 }
- // zad 29. --- Napisati program koji sa standardnog ulaza učitava string genom koji se sastoji od 
-//              velikih slova ’A’, ’C’, ’G’, ’T’ (skraćenice za 4 nukleotidne baze adenin, citozin, guanin 
-//              i timin) i prirodan broj k. Vaš program treba da pronađe i odštampa sve podstringove 
-//              stringa genom dužine k koji se u njemu javljaju više od jednom. Ne štampati duplikate.
+// 29. Napisati program koji sa standardnog ulaza učitava string genom koji se sastoji od
+// velikih slova ’A’, ’C’, ’G’, ’T’ (skraćenice za 4 nukleotidne baze adenin, citozin, guanin
+// i timin) i prirodan broj k. Vaš program treba da pronađe i odštampa sve podstringove
+// stringa genom dužine k koji se u njemu javljaju više od jednom. Ne štampati duplikate.
+// Ulaz:                              Ulaz:
+// AAAAAAAAAAAAA                      AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT
+// 5                                  10
+// Izlaz:                             Izlaz:
+// AAAAA                              AAAAACCCCC
+//                                    AAAACCCCCA
+//                                    AAACCCCCAA
+//                                    AACCCCCAAA
+//                                    ACCCCCAAAA
+//                                    CCCCCAAAAA
 
 
 void zad29() {
@@ -854,8 +914,8 @@ void zad29() {
 
 }
 
-// zad 30. --- Napisati program koji za učitani string nalazi i štampa najduži podstring datog stringa 
-//             koji je palindrom
+// 30. Napisati program koji za učitani string nalazi i štampa najduži podstring datog stringa
+// koji je palindrom. Na primjer za string: “babamamabbaaab” odgovor je: “bamamab”.
 
 bool jePalindrom(string s) {
     for(int i = 0; i < s.size()/2; i++) {
@@ -883,9 +943,10 @@ void zad30() {
     cout << "Nema palindroma" << endl;
 }
 
-// zad 31. --- Napisati funkciju bool anagram(string str1, string str2) kojom se provjerava da li su 
-//             dva data stringa anagrami. Stringovi su anagrami ukoliko se jedan string može dobiti 
-//             premještanjem  slova  drugog  stringa.  
+// 31. Napisati funkciju bool anagram(string str1, string str2) kojom se provjerava da li su
+// dva data stringa anagrami. Stringovi su anagrami ukoliko se jedan string može dobiti
+// premještanjem slova drugog stringa. Na primjer stringovi “ortoped“ i “torpedo“ su
+// anagrami.
 
 void zad31() {
     string s1;
@@ -915,10 +976,19 @@ void zad31() {
 
 }
 
-// zad 33. ---  Napisati program koji sa  standardnog  ulaza učitava  dva  stringa A i B koji sadrže 
-//              isključivo mala slova engleske abecede. Program treba da pronađe i odštampa slova 
-//              po kojima se stringovi A i B razlikuju (da jedan sadrži određeno slovo a drugi ne). 
-//              Svako ponavljanje određenog slova, posmatra se odvojeno.
+// 33. Napisati program koji sa standardnog ulaza učitava dva stringa A i B koji sadrže
+// isključivo mala slova engleske abecede. Program treba da pronađe i odštampa slova
+// po kojima se stringovi A i B razlikuju (da jedan sadrži određeno slovo a drugi ne).
+// Svako ponavljanje određenog slova, posmatra se odvojeno.
+// Primjeri:
+//  Ulaz:                                       Ulaz:
+//  bcae                                        abaad
+//  cdba                                        baab
+//  Izlaz:                                      Izlaz:
+//  ed                                          adb
+// Objašnjenje: Za stringove "abaad" i "baab" štampa se "adb" jer string A sadrži tri slova
+// 'a', a string B dva. String B sadrži dva slova 'b', dok string A sadrži jedno. Slovo 'd'
+// pojavljuje se samo u stringu A.
 
 void zad33() {
     string s1;
@@ -945,8 +1015,15 @@ void zad33() {
     }
 }
 
-// zad 34. --- Napisati program koji sa standardnog ulaza učitava dva stringa A i B i provjerava da 
-//             li  se  string  A  može  sastaviti  korišćenjem  isključivo  slova  iz  stringa  B. 
+// 34. Napisati program koji sa standardnog ulaza učitava dva stringa A i B i provjerava da
+// li se string A može sastaviti korišćenjem isključivo slova iz stringa B. Ukoliko je
+// moguće odštampati „DA“. U suprotnom, odštampati „NE“.
+// Primjeri:
+//   Ulaz:                         Ulaz:                         Ulaz:
+//   a                             aa                            aa
+//   b                             ab                            aba
+//   Izlaz:                        Izlaz:                        Izlaz:
+//   NE                            NE                            DA
 
 void zad34() {
     string s1;
@@ -977,10 +1054,12 @@ void zad34() {
     cout << "Moze" << endl;
 }
 
-// zad 35. ---  IP adresa je jedinstvena oznaka hosta u računarskoj mreži. IP adresa se sastoji od 
-//              četiri prirodna broja od 0 do 255 (bez vodećih nula) odvojena tačkama. Napisati 
-//              program koji sa standardnog ulaza učitava string i provjerava da li taj string 
-//              predstavlja validnu IP adresu.
+// 35. IP adresa je jedinstvena oznaka hosta u računarskoj mreži. IP adresa se sastoji od
+// četiri prirodna broja od 0 do 255 (bez vodećih nula) odvojena tačkama. Napisati
+// program koji sa standardnog ulaza učitava string i provjerava da li taj string
+// predstavlja validnu IP adresu. Primjeri validnih IP adresa su: “192.168.1.0”,
+// “255.255.0.0”, “0.1.2.201”. Primjeri nevalidnih IP adresa su: “2.011.255.245”,
+// “192.168.1.312”, “192.168.1x1”.
 
 bool segmentJeValidan(string s) {
     for(int i = 0; i < s.size(); i++) {
@@ -1030,6 +1109,7 @@ void zad35() {
     cout << "Validan" << endl;
 
 }
+
 int main() {
     // ZADATAK 8. NIJE URADJEN
     // ZADATAK 27. NIJE RUADJEN 
