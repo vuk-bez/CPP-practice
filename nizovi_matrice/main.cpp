@@ -5,15 +5,35 @@ using namespace std;
 // Zadaci su iz fajla Prva grupa zadatak za vjezbu.pdf i to druga kategorija
 
 //funkcije unosNiza i ispisNiza bice nam potrebne za naredne zadatke
-void unosNiza(int* niz, int n) {
+template<typename T>
+void unosNiza(T* niz, int n) {
     for (int i = 0; i < n; i++) {
         cin >> niz[i];
     }
 }
-
-void ispisNiza(int* niz, int n) {
+template<typename T>
+void ispisNiza(T* niz, int n) {
     for (int i = 0; i < n; i++) {
         cout << niz[i] << " ";
+    }
+}
+
+template<typename T>
+void unosMatrice(T** matrica, int n, int m) {
+    for(int i = 0; i < n; i++) {
+        for(int j = 0; j < m; j++) {
+            cin >> matrica[i][j];
+        }
+    }
+}
+
+template<typename T>
+void ispisMatrice(T** matrica, int n, int m) {
+    for(int i = 0; i < n; i++) {
+        for(int j = 0; j < m; j++) {
+            cout << matrica[i][j] << " ";
+        }
+        cout << endl;
     }
 }
 
